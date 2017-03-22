@@ -1,5 +1,25 @@
 # Application Function Planing 
- 
+
+Gobal variables:
+-------------------------
+oil        = ['XEG.TO', 'SU.TO', 'CNQ.TO', 'CVE.TO','IMO.TO','CPG.TO', 'ECA.TO', 'HSE.TO', 'ARX.TO','TOU.TO','VET.TO','SVY.TO']
+_gold       = ['XGD.TO','G.TO','ABX.TO','FNV.TO','GOLD','AEM.TO', 'RGLD', 'ELD.TO','AU', 'K.TO','NEM','AGI.TO']
+_tech       = ['F','NOK','FB','BB.TO']
+_lowrisk    = ['MFC.TO', 'XFN.TO']
+_all        = ['XEG.TO']
+
+#Common Variable 
+data        = [] # This global variable is used to store all the data
+today       =time.strftime("%Y%m%d")
+fromDate    ="20160801"
+numberOfDays= 12 # numberOfDays we are trying to calculate the average high and low of the price
+histrogramdata = [] 
+
+
+
+Functions
+-------------------------- 
+
 **Main: **
     filldata(ticker)
     addavgHighandLow()
