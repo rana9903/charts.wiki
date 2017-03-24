@@ -6,3 +6,4 @@ Welcome to the stockcharts wiki! This is a mathematical toll that I have been tr
 
 
 Reference: 
+https://www.lynda.com/Developer-training-tutorials/50-0.html?category=pandas_7715
