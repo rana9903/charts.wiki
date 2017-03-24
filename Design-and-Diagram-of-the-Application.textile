@@ -12,7 +12,7 @@ histrogramdata = []
 
 
 Functions
--------------------------- 
+
 
 **Main: **
     filldata(ticker)
@@ -26,10 +26,3 @@ Functions
 **addavgHighandLow()**
      averagehigh(average):
      averagelow(average):
-
-Diagram:
-
-!https://github.com/rana9903/stockcharts/blob/master/images/3d.PNG?raw=true(3d)!
-
-
-
