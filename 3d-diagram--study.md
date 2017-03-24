@@ -1,4 +1,4 @@
-**## 3d:**
+## 3d:
 
 ***
 The fundamental problem in stock market is there are too much information to process. There are a no simple way to visually plot all the information in a graph with a 2d Matrix. The core of the problem is how to put all the information in the Matrix. 
