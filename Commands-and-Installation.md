@@ -1,9 +1,17 @@
 ## Git commands 
-git remote add origin git@github.com:rana9903/stockcharts.git
-To push:
-Git push
+Add git origin: $git remote add origin git@github.com:rana9903/stockcharts.git
+
+To push: $git push
+
+## Installation:
+
+How to fix numbpy problem in Linux:
+[http://stackoverflow.com/questions/10965336/python-error-no-module-named-pylab](http://stackoverflow.com/questions/10965336/python-error-no-module-named-pylab)
+
+How to install PIP $ sudo apt-get install python-pip 
+
+http://ask.xmodulo.com/install-pip-linux.html
+
+How to install quandl: $ pip install quandl
 
 
-
-How to fix numbpy problem:
-http://stackoverflow.com/questions/10965336/python-error-no-module-named-pylab
