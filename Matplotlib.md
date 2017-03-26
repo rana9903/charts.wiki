@@ -11,6 +11,12 @@ This model have slightly higher chance to make money on the stock. However, If i
 
 ## Model 3: Investment model 
 This one works! Calculate investors sentiment from the news. Buy close to 50 days moving average you will sale it high and wait for the price to come back again 50 days moving average. This works with good stocks.
+
+
+## Model 4: Wealth creation
+Another good way to pick stock is focus on the company which is contributing to wealth creation.
+
+ 
  
 
  
