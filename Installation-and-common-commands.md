@@ -8,7 +8,8 @@ $ git add "File name/folder name"
 $ git commit -m "Added histogram of low and high price"
 
 $ git push
-
+ 
+Some more commands: [http://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html)
 
 
 ## Installation:
