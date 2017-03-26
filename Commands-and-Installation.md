@@ -1,7 +1,15 @@
 ## Git commands 
 Add git origin: $git remote add origin git@github.com:rana9903/stockcharts.git
 
-To push: $git push
+$git push
+
+$ git add "File name/folder name"
+
+$ git commit -m "Added histogram of low and high price"
+
+$ git push
+
+
 
 ## Installation:
 
