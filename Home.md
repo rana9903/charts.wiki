@@ -3,7 +3,7 @@
 
 "**In the business world, the rearview mirror is always clearer than the windshield" - Warren Buffett**
 
-My aim is build a graph that will help everyone to see  what is coming,
+My aim is build a graph that will help everyone to see  through the windshield.
 
 Welcome to the stockcharts wiki! This is a mathematical toll that I have been trying to implement. The graph itself has all the elements but still I dont find it useful. I am looking for specific pattern which I have not found so far from this.  
 
