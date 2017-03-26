@@ -3,8 +3,11 @@ My father sales PetroChemical to many companies. He is in the PetroChemical busi
 
 In addition, I had the opportunity to worked with Suncor Engergy  in Fort mcmurray, the biggest crude oil producer in Canada. I can still  smell the oil smell. So many analyst tries to predict the price yet none of  complex model they have can assure what will the crude oil price  two weeks from now. 
 
+![2014](https://github.com/rana9903/stockcharts/blob/master/images/crude%20oil.jpg?raw=true)
 
 Crude oil market is the most volatile market I have seen so far. The smartest people thinks they understand this market yet no one was able to predict market accurately. This is the only market where I saw price and demand  model does not work.
+
+
 
  
 
