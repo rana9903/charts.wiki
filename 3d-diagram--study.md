@@ -10,30 +10,32 @@ The fundamental problem in stock market is there are too much information to pro
 ![3*4](https://github.com/rana9903/stockcharts/blob/master/images/4d.png?raw=true)
 
 ## Numpy Array:
+Numpy array is o based which means it starts with 0 instead of 1. I was too lazy to redraw the number 
+
+
+
 
 How to declare: 
 >>a = np.arange(27).reshape( ( 3, 3, 3) )
 >>print a
 
-[[
-  [ 0  1  2]
+This is how it will look like:
 
-  [ 3  4  5]
+![3d with value ](https://github.com/rana9903/stockcharts/blob/master/images/3dwithvalue.png?raw=true)
+ 
+Here is how to access them:
 
-  [ 6  7  8]]
+>> print a[1,1,2] 
 
- [
-  [ 9 10 11]
+14
 
-  [12 13 14]
+>> print a[1,0,2]
 
-  [15 16 17]]
+11
 
- [[18 19 20]
+>> print a[2,1,2]
 
-  [21 22 23]
-
-  [24 25 26]]]
+23
 
 
 
