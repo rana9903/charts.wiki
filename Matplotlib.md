@@ -14,7 +14,8 @@ This one works! Calculate investors sentiment from the news. Buy close to 50 day
 
 
 ## Model 4: Wealth creation
-Another good way to pick stock is focus on the company which is contributing to wealth creation.
+This is the best model I have found and works without fail. Try to pick a stock  which is focused  wealth creation. 
+
 
  
  
