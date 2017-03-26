@@ -7,6 +7,14 @@ In addition, I had the opportunity to worked with Suncor Engergy  in Fort mcmurr
 
 Crude oil market is the most volatile market I have seen so far. The smartest people thinks they understand this market yet no one was able to predict market accurately. This is the only market where I saw price and demand  model does not work.
 
+## 10 years chart: 
+![10 years](https://github.com/rana9903/stockcharts/blob/master/images/10yearschart.png?raw=true)
+
+
+## Long term chart with events:
+
+![Long Term Chart](https://github.com/rana9903/stockcharts/blob/master/images/Crude%20Oil%20Price%20since%201979.jpg?raw=true)
+
 
 
  
