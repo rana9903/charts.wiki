@@ -16,7 +16,7 @@ Crude oil market is the most volatile market I have seen so far. The smartest pe
 ![Long Term Chart](https://github.com/rana9903/stockcharts/blob/master/images/Crude%20Oil%20Price%20since%201979.jpg?raw=true)
 
 
-
- 
+Refereces: 
+ http://www.iea.org/newsroom/
 
 
