@@ -23,4 +23,7 @@ http://ask.xmodulo.com/install-pip-linux.html
 
 How to install quandl: $ pip install quandl
 
+Pillow: pip install pillow
+This is the updated library of  pillow. 
+
 
